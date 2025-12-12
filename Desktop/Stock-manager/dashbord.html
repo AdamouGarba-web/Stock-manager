@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="side.css">
+    <title>Dashboard</title>
+</head>
+<body>
+    <input type="checkbox" id="menu-toggle">
+    <header>
+    <div class="container">
+
+        <aside class="sidebar">
+            <div class="icon-texte">
+                <div class="icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h1>Dashboard</h1>
+                </div><hr>
+                <br>
+
+                <nav class="nav-links">
+                    <div class="lien">
+                    <i class="fa-solid fa-gauge"></i>
+                    <a href="dashbord.html">Tableau de bord</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <a href="analytique.html">Analytics</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <a href="commende.html">Commandes</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-gears"></i>
+                        <a href="parametre.html">Paramètres</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-chart-bar"></i>
+                    <a href="rapport.html">Rapports</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-bell"></i>
+                        <a href="">Notifications</a>
+                    </div>
+                </nav><hr>
+                <br>
+                    <div class="bottom">
+                        <div class="adm">
+                           <i class="fa-solid fa-circle-user"></i>
+                           <div>
+                            <p>Administrateur</p>
+                           <span>Gestionnaire</span>
+                           </div>
+                        </div><br>
+                            
+                        <div class="profil">
+                            <i class="fa-solid fa-circle-user"></i>
+                            <a href="popup-toggle">Mon Profil</a>
+                        </div><br>
+
+                        <div class="deconect">
+                            <i class="fa-solid fa-right-from-bracket"></i>
+                            <p>Déconnexion</p>
+                        </div>
+                    </div>
+            </div>
+        </aside>
+    <header>
+    <nav class="navbar">
+           <label for="menu-toggle" class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </label>
+            <div class="gestion">
+                <p>Gestion de Stock - Produits Électroniques</p>
+            </div>
+
+            <div class="admin">
+                <div class="cloche">
+                        <i class="fa-solid fa-bell"></i>
+                    <div class="p-rouge">3</div>
+                </div>
+                
+                <div class="f-droite">
+                    <i class="fa-solid fa-circle-user"></i>
+                    <p>Administrateur</p>
+                </div>
+            </div>
+        </nav>
+    </div>
+    </header>
+
+    <main>
+       <section class="dashboard">
+        <div class="content-dash">
+            <h2>Tableau de Bord Principal</h2>
+            <p>
+                Gestiondes stocks de produits électroniques
+            </p><br>
+            <div class="petits-card">
+                <div class="stock">
+                   <div class="icon-stock">
+                     <i class="fa-solid fa-boxes-stacked"></i>
+                   </div>
+                    <div class="para">
+                        <span>1,234</span>
+                        <small>Produits en Stock</small>
+                    </div>
+                </div>
+
+                <div class="stock">
+                   <div class="icon-stock">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                   </div>
+                    <div class="para">
+                        <span>23</span>
+                        <small>Stock Faible</small>
+                    </div>
+                </div>
+
+                <div class="stock">
+                   <div class="icon-stock">
+                     <i class="fa-solid fa-boxes-stacked"></i>
+                   </div>
+                    <div class="para">
+                        <span>€45,678</span>
+                        <small>Valeur Totale</small>
+                    </div>
+                </div>
+
+                <div class="stock">
+                   <div class="icon-stock">
+                    <i class="fa-solid fa-truck"></i>
+                   </div>
+                    <div class="para">
+                        <span>12</span>
+                        <small>Commandes en Attente</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+       </section><br><br>
+
+       <section class="tab">
+            <div class="table-container">
+                <div class="bar-rech">
+                    <p>Gestion des Stocks</p>
+                    <div class="recherche">
+                        <input type="text" placeholder="🔍 Rechercher un produit....">
+                    </div>
+
+                    <div class="plus">
+                        <div class="add-pdt">
+                            <button>
+                                <i class="fa-solid fa-plus"></i>
+                                Ajouter Produit
+                            </button>
+                        </div>
+
+                        <div class="export">
+                            <button>
+                                <i class="fa-solid fa-download"></i>
+                                Exporter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <table class="content-tab">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>PRODUIT</th>
+                            <th>CATÉGORI</th>
+                            <th>STOCK</th>
+                            <th>PRIX</th>
+                            <th>STATU</th>
+                            <th>ACTIONS</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>#001</td>
+                            <td>
+                                <div class="march">
+                                    <div class="ico">
+                                        <i class="fa-solid fa-laptop"></i>
+                                    </div>
+                                    <div class="marque">
+                                        <span>MacBook Pro 16"</span>
+                                        <small>Apple - M3 Pro</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="catg1">
+                                    <p>LAPTOP</p>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="quant1">
+                                    15
+                                </div>
+                            </td>
+                            <td>€2,899</td>
+                            <td>
+                                <div class="actif">
+                                    Actif
+                                </div>
+                            </td>
+                            <td>
+                                <div class="actions">
+                                    <i class="fa-solid fa-pen-to-square"></i>
+                                    <i class="fa-solid fa-trash"></i>
+                                </div>
+                            </td>
+                        </tr><hr>
+                        <tr>
+                            <td>#002</td>
+                            <td>
+                                <div class="march">
+                                     <div class="ico">
+                                        <i class="fa-solid fa-laptop"></i>
+                                    </div>
+                                    <div class="marque">
+                                        <span>iPhone 15 Pro</span>
+                                        <small>Apple - 128GB</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><div class="catg2">
+                                    <p>SMARTPHONE</p>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="quant2">
+                                    8
+                                </div>
+                            </td>
+                            <td>€1,199</td>
+                            <td>
+                                <div class="actif">
+                                    Actif
+                                </div>
+                            </td>
+                            <td>
+                                <div class="actions">
+                                    <i class="fa-solid fa-pen-to-square"></i>
+                                    <i class="fa-solid fa-trash"></i>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>#003</td>
+                            <td>
+                                <div class="march">
+                                     <div class="ico">
+                                        <i class="fa-solid fa-laptop"></i>
+                                    </div>
+                                    <div class="marque">
+                                        <span>AirPods Pro 2</span>
+                                        <small>Apple - USB-C</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><div class="catg3">
+                                    <p>AUDIO</p>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="quant3">
+                                    3
+                                </div>
+                            </td>
+                            <td>€279</td>
+                            <td>
+                                <div class="actif1">
+                                    Stock Faible
+                                </div>
+                            </td>
+                            <td>
+                                <div class="actions">
+                                    <i class="fa-solid fa-pen-to-square"></i>
+                                    <i class="fa-solid fa-trash"></i>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>#004</td>
+                            <td>
+                                <div class="march">
+                                     <div class="ico">
+                                        <i class="fa-solid fa-laptop"></i>
+                                    </div>
+                                    <div class="marque">
+                                        <span>iPad Air</span>
+                                        <small>Apple - 64GB</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="catg4">
+                                    <p>TABLETTE</p>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="quant1">
+                                    22
+                                </div>
+                            </td>
+                            <td>€649</td>
+                            <td>
+                                <div class="actif">
+                                    Actif
+                                </div>
+                            </td>
+                            <td>
+                                <div class="actions">
+                                    <i class="fa-solid fa-pen-to-square"></i>
+                                    <i class="fa-solid fa-trash"></i>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>#005</td>
+                            <td>
+                                <div class="march">
+                                     <div class="ico">
+                                        <i class="fa-solid fa-laptop"></i>
+                                    </div>
+                                    <div class="marque">
+                                        <span>MacBook TV 4K</span>
+                                        <small>128GB - WiFi</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="catg5">
+                                    <p>TV</p>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="quant2">
+                                    12
+                                </div>
+                            </td>
+                            <td>€179</td>
+                            <td>
+                                <div class="actif">
+                                    Actif
+                                </div>
+                            </td>
+                            <td>
+                                <div class="actions">
+                                    <i class="fa-solid fa-pen-to-square"></i>
+                                    <i class="fa-solid fa-trash"></i>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+       </section>
+    </main>
+
+     <!-- <input type="checkbox" id="popup-toggle" checked>
+
+        <div class="profil-popup">
+                <div class="content-popup">
+                    <div class="mon-p">
+                        <div class="pop-lef">
+                            <i class="fa-solid fa-circle-user"></i>
+                            <p>Mon Profil</p>
+                        </div>
+
+                        label qui ferme le popup
+                        <label class="retour" for="popup-toggle">
+                            <i class="fa-solid fa-xmark"></i>
+                        </label>
+                    </div>
+                    <hr>
+                    <div class="change-ph">
+                        <i class="fa-solid fa-circle-user"></i>
+                        <button>Changer la photo</button>
+                    </div>
+                    <div class="nom-p">
+                        <label for="">
+                            Nom :
+                            <input type="text" value="Administrateur">
+                        </label>
+
+                        <label for="" >
+                            Prénom :
+                            <input type="text" value="Jean">
+                        </label>
+                    </div>
+                    <br>
+                    <div class="nom-p">
+                        <label for="">
+                            Email :
+                            <input type="text" value="admin@dashboard.com">
+                        </label>
+
+                        <label for="" >
+                            Téléphone :
+                            <input type="text" value="+33 6 12 34 56 78">
+                        </label>
+                    </div>
+                    <br>
+                    <div class="role">
+                        <label for="">
+                            Rôle :
+                            <input type="text" value="Gestionnaire">
+                        </label>
+                    </div>
+                    <div class="role">    
+                        <label for="" ><br>
+                            Dernière connexion :
+                            <input type="text" value="15 Janvier 2024 à 14:30">
+                        </label>
+                    </div>
+                    <br>
+                    <div class="btns">
+                        <div class="btn1"><button>Fermer</button></div>
+                        <div class="bnt2"><button>Sauvegarder</button></div>
+                    </div>
+            </div>
+        </div> -->
+
+</body>
+</html>

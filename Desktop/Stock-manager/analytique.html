@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="side.css">
+    <title>Document</title>
+</head>
+<body>
+    <input type="checkbox" id="menu-toggle">
+    <div class="container">
+
+        <aside class="sidebar">
+            <div class="icon-texte">
+                <div class="icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h1>Dashboard</h1>
+                </div><hr>
+                <br>
+
+                <nav class="nav-links">
+                    <div class="lien">
+                    <i class="fa-solid fa-gauge"></i>
+                    <a href="dashbord.html">Tableau de bord</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <a href="analytique.html">Analytics</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <a href="commende.html">Commandes</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-gears"></i>
+                        <a href="parametre.html">Paramètres</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-chart-bar"></i>
+                    <a href="rapport.html">Rapports</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-bell"></i>
+                        <a href="">Notifications</a>
+                    </div>
+                </nav><hr>
+                <br>
+                    <div class="bottom">
+                        <div class="adm">
+                           <i class="fa-solid fa-circle-user"></i>
+                           <div>
+                            <p>Administrateur</p>
+                           <span>Gestionnaire</span>
+                           </div>
+                        </div><br>
+                            
+                        <div class="profil">
+                            <i class="fa-solid fa-circle-user"></i>
+                            <a href="popup-toggle">Mon Profil</a>
+                        </div><br>
+
+                        <div class="deconect">
+                            <i class="fa-solid fa-right-from-bracket"></i>
+                            <p>Déconnexion</p>
+                        </div>
+                    </div>
+            </div>
+        </aside>
+    <header>
+    <nav class="navbar">
+           <label for="menu-toggle" class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </label>
+            <div class="gestion">
+                <p>Gestion de Stock - Produits Électroniques</p>
+            </div>
+
+            <div class="admin">
+                <div class="cloche">
+                        <i class="fa-solid fa-bell"></i>
+                    <div class="p-rouge">3</div>
+                </div>
+                
+                <div class="f-droite">
+                    <i class="fa-solid fa-circle-user"></i>
+                    <p>Administrateur</p>
+                </div>
+            </div>
+        </nav>
+    </div>
+    </header>
+
+    <main>
+        <section class="dashboard">
+        <div class="content-dash">
+             <div class="lytic">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h2>Analytics & Rapports</h2>
+                </div>
+            
+            <p>
+                Analyse complète des performences et tendances
+            </p><br>
+            <div class="petits-card">
+                <div class="stock">
+                   <div class="icon-stock">
+                      <i class="fa-solid fa-chart-line"></i>
+                   </div>
+                    <div class="para">
+                        <span>€45,678</span>
+                        <small>Chiffre d'affaires</small>
+                        <div class="quant1">
+                                    +12.5%
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stock">
+                   <div class="icon-stock">
+                     <i class="fa-solid fa-cart-shopping"></i>
+                   </div>
+                    <div class="para">
+                        <span>1,234</span>
+                        <small>Stock Faible</small>
+                         <div class="quant1">
+                                    +8.2%
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stock">
+                   <div class="icon-stock">
+                    <i class="fa-solid fa-users"></i>
+                   </div>
+                    <div class="para">
+                        <span>€45,678</span>
+                        <small>Valeur Totale</small>
+                        <div class="quant2">
+                                    -2.1%
+                                </div>
+                    </div>
+                </div>
+
+                <div class="stock">
+                   <div class="icon-stock">
+                    <i class="fa-solid fa-percent"></i>
+                   </div>
+                    <div class="para">
+                        <span>12</span>
+                        <small>Commandes en Attente</small>
+                         <div class="quant1">
+                                    +0.3%
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+       </section><br><br>
+
+       <!-- Evolution des ventes -->
+        <section>
+            <div class="content-evolut">
+                <div class="evolution">
+                   <div class="case">
+                        <div class="evolu">
+                            <i class="fa-solid fa-chart-area"></i>
+                            <h3>Évolution des ventes</h3>
+                        </div>
+                        <form action="">
+                            <select id="">
+                                <option value="">30 derniers jours</option>
+                                <option value="">7 dernier jours</option>
+                                <option value="">30 dernier jours</option>
+                                <option value="">90 dernier jours</option>
+                            </select>
+                        </form>
+                   </div><hr><br><br>
+
+                   <div class="barrette">
+                        <div class="premiere">
+                            <div class="barre1"></div>
+                            <small>Jan</small>
+                            <span>€8,500</span>
+                        </div>
+
+                        <div class="premiere">
+                            <div class="barre2"></div>
+                            <small>Fév</small>
+                            <span>€9,200</span>
+                        </div>
+
+                        <div class="premiere">
+                            <div class="barre3"></div>
+                            <small>Mar</small>
+                            <span>€7,800</span>
+                        </div>
+
+                        <div class="premiere">
+                            <div class="barre4"></div>
+                            <small>Avr</small>
+                            <span>€9,500</span>
+                        </div>
+
+                        <div class="premiere">
+                            <div class="barre5"></div>
+                            <small>Mai</small>
+                            <span>€8,800</span>
+                        </div>
+
+                        <div class="premiere">
+                            <div class="barre6"></div>
+                            <small>Jun</small>
+                            <span>€8,500</span>
+                        </div>
+
+                        <div class="premiere">
+                            <div class="barre7"></div>
+                            <small>Jul</small>
+                            <span>€9,600</span>
+                        </div>
+
+                        <div class="premiere">
+                            <div class="barre8"></div>
+                            <small>Aoû</small>
+                            <span>€8,200</span>
+                        </div>
+
+                        <div class="premiere">
+                            <div class="barre9"></div>
+                            <small>Sept</small>
+                            <span>€8,900</span>
+                        </div>
+
+                        <div class="premiere">
+                            <div class="barre10"></div>
+                            <small>Oct</small>
+                            <span>€8,900</span>
+                        </div>
+
+                        <div class="premiere">
+                            <div class="barre11"></div>
+                            <small>Nov</small>
+                            <span>€8,500</span>
+                        </div>
+
+                        <div class="premiere">
+                            <div class="barre12"></div>
+                            <small>Dec</small>
+                            <span>€8,500</span>
+                        </div>
+                   </div>
+
+                   <div class="reel">
+                    <span>
+                        <i class="fa-solid fa-circle fa-xs" style="color: #2427f1;"></i>
+                        <p>ventes Réelles</p>
+                    </span>
+                        
+                    <span>
+                        <i class="fa-solid fa-circle fa-xs" style="color: #3bea38;"></i>
+                        <p>Objectifs</p>
+                    </span>
+                   </div>
+                </div>
+
+                <div class="reparti">
+                    <div class="par-cat">
+                        <div class="evolu">
+                           <i class="fa-solid fa-chart-bar"></i>
+                            <h3>Répartition par Catégorie</h3>
+                        </div><hr>
+                        <div class="access">
+                            <p>Smartphones</p>
+                            <span>€15,980</span>
+                        </div>
+                        <div class="rang">
+                                <input type="range">
+                                <small>35%</small>
+                        </div>
+
+                        <div class="access">
+                            <p>Smartphones</p>
+                            <span>€15,980</span>
+                        </div>
+                        <div class="rang">
+                                <input type="range">
+                                <small>25%</small>
+                        </div>
+
+                        <div class="access">
+                            <p>Smartphones</p>
+                            <span>€15,980</span>
+                        </div>
+                        <div class="rang">
+                                <input type="range">
+                                <small>20%</small>
+                        </div>
+
+                        <div class="access">
+                            <p>Smartphones</p>
+                            <span>€15,980</span>
+                        </div>
+                        <div class="rang">
+                                <input type="range">
+                                <small>20%</small>
+                            </div>
+                    </div>
+                </div>
+
+            </div>
+        </section><br><br>
+
+        <section class="tab">
+            <div class="table-container">
+                <div class="trophe">
+                    <div class="top">
+                        <i class="fa-solid fa-trophy"></i>
+                        <p>Top Produits</p>
+                    </div>
+
+                    <form action="">
+                            <select id="">
+                                <option value="">Par ventes</option>
+                                <option value="">Par revenus</option>
+                                <option value="">Par marge</option>
+                            </select>
+                    </form>
+                </div><hr>
+
+                <table class="content-tab">
+                    <thead>
+                        <tr>
+                            <th>Rang</th>
+                            <th>Produit</th>
+                            <th>Ventes</th>
+                            <th>Revenus</th>
+                            <th>Maege</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="ang">1</div>
+                            </td>
+                            <td>
+                                <i class="fa-solid fa-laptop"></i>
+                                <span>iPhone 15 Pro</span>
+                            </td>
+                            <td>234</td>
+                            <td>€280,866</td>
+                            <td>€42,130</td>
+                        </tr>
+
+                        <tr>
+                            <td><div class="ange">2</div></td>
+                            <td>
+                                <i class="fa-solid fa-laptop"></i>
+                                <span>MacBook Pro</span>
+                            </td>
+                            <td>89</td>
+                            <td>€257,911</td>
+                            <td>€51,582</td>
+                        </tr>
+
+                        <tr>
+                            <td><div class="ang">3</div></td>
+                            <td>
+                                 <i class="fa-solid fa-laptop"></i>
+                                 <span>AirPods Pro</span>
+                            </td>
+                            <td>445</td>
+                            <td>€124,155</td>
+                            <td>€18,623</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+        </section>
+    </main>
+
+     <!-- <input type="checkbox" id="popup-toggle" checked>
+
+        <div class="profil-popup">
+                <div class="content-popup">
+                    <div class="mon-p">
+                        <div class="pop-lef">
+                            <i class="fa-solid fa-circle-user"></i>
+                            <p>Mon Profil</p>
+                        </div>
+
+                        label qui ferme le popup
+                        <label class="retour" for="popup-toggle">
+                            <i class="fa-solid fa-xmark"></i>
+                        </label>
+                    </div>
+                    <hr>
+                    <div class="change-ph">
+                        <i class="fa-solid fa-circle-user"></i>
+                        <button>Changer la photo</button>
+                    </div>
+                    <div class="nom-p">
+                        <label for="">
+                            Nom :
+                            <input type="text" value="Administrateur">
+                        </label>
+
+                        <label for="" >
+                            Prénom :
+                            <input type="text" value="Jean">
+                        </label>
+                    </div>
+                    <br>
+                    <div class="nom-p">
+                        <label for="">
+                            Email :
+                            <input type="text" value="admin@dashboard.com">
+                        </label>
+
+                        <label for="" >
+                            Téléphone :
+                            <input type="text" value="+33 6 12 34 56 78">
+                        </label>
+                    </div>
+                    <br>
+                    <div class="role">
+                        <label for="">
+                            Rôle :
+                            <input type="text" value="Gestionnaire">
+                        </label>
+                    </div>
+                    <div class="role">    
+                        <label for="" ><br>
+                            Dernière connexion :
+                            <input type="text" value="15 Janvier 2024 à 14:30">
+                        </label>
+                    </div>
+                    <br>
+                    <div class="btns">
+                        <div class="btn1"><button>Fermer</button></div>
+                        <div class="bnt2"><button>Sauvegarder</button></div>
+                    </div>
+            </div>
+        </div> -->
+
+</body>
+</html>

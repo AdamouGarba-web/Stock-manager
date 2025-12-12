@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="side.css">
+    <title>Rapport & Analytics</title>
+</head>
+<body>
+    <input type="checkbox" id="menu-toggle">
+    <div class="container">
+
+        <aside class="sidebar">
+            <div class="icon-texte">
+                <div class="icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h1>Dashboard</h1>
+                </div><hr>
+                <br>
+
+                <nav class="nav-links">
+                    <div class="lien">
+                    <i class="fa-solid fa-gauge"></i>
+                    <a href="dashbord.html">Tableau de bord</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <a href="analytique.html">Analytics</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <a href="commende.html">Commandes</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-gears"></i>
+                        <a href="parametre.html">Paramètres</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-chart-bar"></i>
+                    <a href="rapport.html">Rapports</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-bell"></i>
+                        <a href="">Notifications</a>
+                    </div>
+                </nav><hr>
+                <br>
+                    <div class="bottom">
+                        <div class="adm">
+                           <i class="fa-solid fa-circle-user"></i>
+                           <div>
+                            <p>Administrateur</p>
+                           <span>Gestionnaire</span>
+                           </div>
+                        </div><br>
+                            
+                        <div class="profil">
+                            <i class="fa-solid fa-circle-user"></i>
+                            <!-- BOUTON QUI OUVRE LE POPUP -->
+                            <label for="popup-toggle" class="open-profile">
+                                Mon Profil
+                            </label>
+                        </div><br>
+
+                        <div class="deconect">
+                            <i class="fa-solid fa-right-from-bracket"></i>
+                            <p>Déconnexion</p>
+                        </div>
+                    </div>
+            </div>
+        </aside>
+    <header>
+    <nav class="navbar">
+           <label for="menu-toggle" class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </label>
+            <div class="gestion">
+                <p>Gestion de Stock - Produits Électroniques</p>
+            </div>
+
+            <div class="admin">
+                <div class="cloche">
+                        <i class="fa-solid fa-bell"></i>
+                    <div class="p-rouge">3</div>
+                </div>
+                
+                <div class="f-droite">
+                    <i class="fa-solid fa-circle-user"></i>
+                    <p>Administrateur</p>
+                </div>
+            </div>
+        </nav>
+    </div>
+    </header>
+
+    <main>
+       
+        <section>
+             <div class="content-dash">
+                    <div class="lytic">
+                        <i class="fa-solid fa-chart-bar"></i>
+                        <h2>Rapports & Analytics</h2>
+                    </div>
+                    <p>
+                        Génération et consultation des rapports détaillés
+                    </p><br>
+            </div>
+       </section>
+
+       <section>
+        <div class="content-rapp">
+            <div class="raport">
+                <label for="" class="staf">
+                        <span>Type de rapport : </span>
+                        <select id="" class="yerima">
+                                <option value="">Rapport des ventes</option>
+                                <option value="">Rapport de stock</option>
+                                <option value="">Rapport financier</option>
+                        </select>
+                </label>
+
+                <label for="" class="staf">
+                        <span>Période :</span>
+                        <select id="" class="yerima">
+                                <option value="">Aujourd'hui</option>
+                                <option value="">Ce mois</option>
+                                <option value="">Ce trimestre</option>
+                        </select>
+                </label>
+
+                <label for="" class="staf">
+                    <span>Format :</span>
+                        <select id="" class="yerima">
+                                <option value="">PDF</option>
+                                <option value="">Excel</option>
+                                <option value="">CSV</option>
+                        </select>
+                </label>
+
+                <div class="rele">
+                    <button class=" gene">
+                    <i class="fa-solid fa-file-arrow-down"></i>
+                    <p>Générer le rapport</p>
+                </button>
+                </div>
+            </div>
+        </div>
+       </section><br><br>
+
+       <section>
+         <div class="content-rapo">
+
+            <div class="parnt">
+                <div class="divi">
+                   <div class="icon-stock">
+                     <i class="fa-solid fa-chart-line"></i>
+                   </div>
+                    <div class="tronic">
+                        <p>Ventes du mois</p>
+                        <div class="import">
+                        <div class="chif">
+                            <span>€45,678</span>
+                            <small>Chiffre d'affaires</small>
+                        </div>
+
+                       <div class="chif">
+                            <span>+ 12.3%</span>
+                            <small>vs mois dernier</small>
+                        </div>
+                        </div>
+                        <div class="disp">
+                        <button>Voir détails</button>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="divi">
+                   <div class="icon-stock">
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                   </div>
+                    <div class="tronic">
+                        <p>État du stock</p>
+                        <div class="import">
+                        <div class="chif">
+                         <span>5,678</span>
+                        <small>Articles en stock</small>
+                       </div>
+
+                       <div class="chif">
+                         <span>78</span>
+                        <small>Stock faible</small>
+                       </div>
+                       </div>
+                        <div class="disp">
+                        <button>Voir détails</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="divi">
+                   <div class="icon-stock">
+                     <i class="fa-solid fa-users"></i>
+                   </div>
+                    <div class="tronic">
+                        <p>Clients</p>
+                        <div class="import">
+                       <div class="chif">
+                         <span>4678</span>
+                        <small>Nouveaux clients</small>
+                       </div>
+
+                       <div class="chif">
+                         <span>5,678</span>
+                        <small>Totale clients</small>
+                       </div>
+                       </div>
+                        <div class="disp">
+                        <button>Voir détails</button>
+                        </div>
+                    </div>
+                   
+                </div>
+
+            </div>
+    
+         </div>
+       </section><br><br>
+
+        <section class="tab">
+            <div class="table-container">
+                <div class="trophe">
+                    <div class="top">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        <p>Historique des Rapports</p>
+                    </div>
+                </div><hr>
+
+                <table class="content-tab">
+                    <thead>
+                        <tr>
+                            <th>Nom du rapport</th>
+                            <th>Type</th>
+                            <th>Date de génération</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="angre">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                    <p>Rapport_ventes_janvier_2024.pdf</p>
+                                </div>
+                            </td>
+                            <td>Ventes</td>
+                            <td>15 Jan 2024</td>
+                            <td>Terminé</td>
+                            <td>
+                                <div class="angre">
+                                    <i class="fa-solid fa-download"></i>
+                                    <i class="fa-solid fa-trash"></i>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><div class="angre">
+                                <i class="fa-solid fa-file-excel"></i>
+                                <p>Stock_inventaire_janvier_2024.xlsx</p>
+                            </div></td>
+                            <td>Stock</td>
+                            <td>14 Jan 2024</td>
+                            <td>Terminé</td>
+                            <td>
+                                <div class="angre">
+                                    <i class="fa-solid fa-download"></i>
+                                    <i class="fa-solid fa-trash"></i>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><div class="angre">
+                                <i class="fa-solid fa-spinner"></i>
+                                <p>Rapport_financier_trimestre.xlsx</p>
+                            </div></td>
+                            <td>Financier</td>
+                            <td>En cours...</td>
+                            <td>En cours...</td>
+                            <td>
+                                <div class="angre">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+        </section>
+
+    </main>
+
+     <input type="checkbox" id="popup-toggle" checked>
+
+        <div class="profil-popup">
+                <div class="content-popup">
+                    <div class="mon-p">
+                        <div class="pop-lef">
+                            <i class="fa-solid fa-circle-user"></i>
+                            <p>Mon Profil</p>
+                        </div>
+
+                        label qui ferme le popup
+                        <label class="retour" for="popup-toggle">
+                            <i class="fa-solid fa-xmark"></i>
+                        </label>
+                    </div>
+                    <hr>
+                    <div class="change-ph">
+                        <i class="fa-solid fa-circle-user"></i>
+                        <button>Changer la photo</button>
+                    </div>
+                    <div class="nom-p">
+                        <label for="">
+                            Nom :
+                            <input type="text" value="Administrateur">
+                        </label>
+
+                        <label for="" >
+                            Prénom :
+                            <input type="text" value="Jean">
+                        </label>
+                    </div>
+                    <br>
+                    <div class="nom-p">
+                        <label for="">
+                            Email :
+                            <input type="text" value="admin@dashboard.com">
+                        </label>
+
+                        <label for="" >
+                            Téléphone :
+                            <input type="text" value="+33 6 12 34 56 78">
+                        </label>
+                    </div>
+                    <br>
+                    <div class="role">
+                        <label for="">
+                            Rôle :
+                            <input type="text" value="Gestionnaire">
+                        </label>
+                    </div>
+                    <div class="role">    
+                        <label for="" ><br>
+                            Dernière connexion :
+                            <input type="text" value="15 Janvier 2024 à 14:30">
+                        </label>
+                    </div>
+                    <br>
+                    <div class="btns">
+                        <div class="btn1"><button>Fermer</button></div>
+                        <div class="bnt2"><button>Sauvegarder</button></div>
+                    </div>
+            </div>
+        </div>
+
+</body>
+</html>

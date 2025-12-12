@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="side.css">
+    <title>Document</title>
+</head>
+<body>
+    <input type="checkbox" id="menu-toggle">
+    <div class="container">
+
+        <aside class="sidebar">
+            <div class="icon-texte">
+                <div class="icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h1>Dashboard</h1>
+                </div><hr>
+                <br>
+
+                <nav class="nav-links">
+                    <div class="lien">
+                    <i class="fa-solid fa-gauge"></i>
+                    <a href="dashbord.html">Tableau de bord</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <a href="analytique.html">Analytics</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <a href="commende.html">Commandes</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-gears"></i>
+                        <a href="parametre.html">Paramètres</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-chart-bar"></i>
+                    <a href="rapport.html">Rapports</a>
+                    </div>
+
+                    <div class="lien">
+                        <i class="fa-solid fa-bell"></i>
+                        <a href="">Notifications</a>
+                    </div>
+                </nav><hr>
+                <br>
+                    <div class="bottom">
+                        <div class="adm">
+                           <i class="fa-solid fa-circle-user"></i>
+                           <div>
+                            <p>Administrateur</p>
+                           <span>Gestionnaire</span>
+                           </div>
+                        </div><br>
+                            
+                        <div class="profil">
+                            <i class="fa-solid fa-circle-user"></i>
+                            <a href="popup-toggle">Mon Profil</a>
+                        </div><br>
+
+                        <div class="deconect">
+                            <i class="fa-solid fa-right-from-bracket"></i>
+                            <p>Déconnexion</p>
+                        </div>
+                    </div>
+            </div>
+        </aside>
+    <header>
+    <nav class="navbar">
+           <label for="menu-toggle" class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </label>
+            <div class="gestion">
+                <p>Gestion de Stock - Produits Électroniques</p>
+            </div>
+
+            <div class="admin">
+                <div class="cloche">
+                        <i class="fa-solid fa-bell"></i>
+                    <div class="p-rouge">3</div>
+                </div>
+                
+                <div class="f-droite">
+                    <i class="fa-solid fa-circle-user"></i>
+                    <p>Administrateur</p>
+                </div>
+            </div>
+        </nav>
+    </div>
+    </header>
+
+    <main>
+       <section>
+             <div class="content-dash">
+                    <div class="lytic">
+                        <i class="fa-solid fa-gears"></i>
+                        <h2>Paramètres & Configuration</h2>
+                    </div>
+                    <p>
+                        Configuration du système et préférences utilisateur
+                    </p><br>
+            </div>
+       </section>
+
+       <section>
+        <div class="content-param">
+            <div class="etre">
+                <i class="fa-solid fa-sliders"></i>
+                <p>Paramètres Généraux</p>
+            </div>
+
+            <div class="parent">
+                <div class="div1">
+                    <div class="ntifi">
+                        <p>Notifications</p>
+                        <span>Recevoir des notifications par email</span>
+                    </div>
+                    <div class="oui-no">
+                       <input type="checkbox" name="" id="check">
+                       <label for="check" class="button"></label>
+                    </div>
+                </div>
+
+                <div class="div2">
+                     <div class="ntifi">
+                        <p>Mode Sombre</p>
+                        <span>Activer le thème sombre</span>
+                    </div>
+                    <div class="oui-no">
+                       <input type="checkbox" name="" id="check2">
+                       <label for="check2" class="button"></label>
+                    </div>
+                </div>
+
+                <div class="div3">
+                     <div class="ntifi">
+                        <p>Auto-sauvegarde</p>
+                        <span>Sauvegarder automatiquement les <br>modifications</span>
+                    </div>
+                    <div class="oui-no">
+                       <input type="checkbox" name="" id="check3">
+                       <label for="check3" class="button"></label>
+                    </div>
+                </div>
+
+                <div class="div4">
+                     <div class="ntifi">
+                        <p>Langue</p>
+                        <span>Langue de l'interface</span>
+                    </div>
+                    <div class="oui-no">
+                       <form action="">
+                            <select id="">
+                                <option value="">Français</option>
+                                <option value="">Anglais</option>
+                                <option value="">Russe</option>
+                            </select>
+                    </form>
+                    </div>
+                </div>
+            </div>
+    
+        </div>
+       </section><br>
+
+        <section>
+        <div class="content-param">
+            <div class="etre">
+                <i class="fa-solid fa-boxes-stacked"></i>
+                <p>Gestion de Stock</p>
+            </div>
+
+            <div class="parent">
+                <div class="div1">
+                    <div class="ntifi">
+                        <p>Seuil d'alerte</p>
+                        <span>Nombre minimum d'articles avant <br>alerte</span>
+                    </div>
+                    <div class="oui">
+                       <input type="number" name="" placeholder="8" id="">
+                    </div>
+                </div>
+
+                <div class="div2">
+                    <div class="ntifi">
+                        <p>Auto-commande</p>
+                        <span>Commander automatiquement en cas de <br>stock faible</span>
+                    </div>
+                    <div class="oui-no">
+                       <input type="checkbox" name="" id="check4">
+                       <label for="check4" class="button"></label>
+                    </div>
+                </div>
+
+                <div class="div3">
+                     <div class="ntifi">
+                        <p>Devise</p>
+                        <span>Devise d'affichage</span>
+                    </div>
+                    <div class="oui-no">
+                        <form action="">
+                            <select id="">
+                                <option value="">Euro (€)</option>
+                                <option value="">Dollar($)</option>
+                                <option value="">XOF (CFA)</option>
+                            </select>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+       </section><br>
+
+        <section>
+        <div class="content-param">
+            <div class="etre">
+                <i class="fa-solid fa-shield"></i>
+                <p>Sécurité</p>
+            </div>
+
+            <div class="parent">
+                <div class="div1">
+                    <div class="ntifi">
+                        <p>Authentification à deux facteurs</p>
+                        <span>Active la 2FA pour plus de securité</span>
+                    </div>
+                    <div class="ouin">
+                       <button>Activer</button>
+                    </div>
+                </div>
+
+                <div class="div2">
+                    <div class="ntifi">
+                        <p>Changer le mot de passe</p>
+                        <span>Modifier votre mot de passe actuel</span>
+                    </div>
+                    <div class="oui-n">
+                       <button>Changer</button>
+                    </div>
+                </div>
+
+                <div class="div3">
+                     <div class="ntifi">
+                        <p>Sessions actives</p>
+                        <span>Gérer les sessions connectées</span>
+                    </div>
+                    <div class="ouino">
+                        <button>Voir (3)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+       </section><br>
+
+       <section>
+        <div class="content-param">
+            <div class="etre">
+                <i class="fa-solid fa-database"></i>
+                <p>Système</p>
+            </div>
+
+            <div class="prent">
+                <button class="sauv">
+                    <i class="fa-solid fa-floppy-disk"></i>
+                    <p>Sauvegarder la configuration</p>
+                </button>
+
+                <button class="expor">
+                    <i class="fa-solid fa-download"></i>
+                    <p>Exporter les paramètres</p>
+                </button>
+
+                <button class="reini">
+                    <i class="fa-solid fa-rotate-left"></i>
+                    <p>Rénitialiser par défaut</p>
+                </button>
+
+                <button class="efac">
+                    <i class="fa-solid fa-trash"></i>
+                    <p>Effacer toutes les données</p>
+                </button>
+            </div>
+        </div>
+       </section>
+    </main>
+
+     <!-- <input type="checkbox" id="popup-toggle" checked>
+
+        <div class="profil-popup">
+                <div class="content-popup">
+                    <div class="mon-p">
+                        <div class="pop-lef">
+                            <i class="fa-solid fa-circle-user"></i>
+                            <p>Mon Profil</p>
+                        </div>
+
+                        label qui ferme le popup
+                        <label class="retour" for="popup-toggle">
+                            <i class="fa-solid fa-xmark"></i>
+                        </label>
+                    </div>
+                    <hr>
+                    <div class="change-ph">
+                        <i class="fa-solid fa-circle-user"></i>
+                        <button>Changer la photo</button>
+                    </div>
+                    <div class="nom-p">
+                        <label for="">
+                            Nom :
+                            <input type="text" value="Administrateur">
+                        </label>
+
+                        <label for="" >
+                            Prénom :
+                            <input type="text" value="Jean">
+                        </label>
+                    </div>
+                    <br>
+                    <div class="nom-p">
+                        <label for="">
+                            Email :
+                            <input type="text" value="admin@dashboard.com">
+                        </label>
+
+                        <label for="" >
+                            Téléphone :
+                            <input type="text" value="+33 6 12 34 56 78">
+                        </label>
+                    </div>
+                    <br>
+                    <div class="role">
+                        <label for="">
+                            Rôle :
+                            <input type="text" value="Gestionnaire">
+                        </label>
+                    </div>
+                    <div class="role">    
+                        <label for="" ><br>
+                            Dernière connexion :
+                            <input type="text" value="15 Janvier 2024 à 14:30">
+                        </label>
+                    </div>
+                    <br>
+                    <div class="btns">
+                        <div class="btn1"><button>Fermer</button></div>
+                        <div class="bnt2"><button>Sauvegarder</button></div>
+                    </div>
+            </div>
+        </div> -->
+
+</body>
+</html>
